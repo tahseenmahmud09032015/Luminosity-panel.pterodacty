@@ -1,2 +1,1 @@
-# Luminosity-panel.pterodacty
-Panel
+# Project has been Abandoned.
